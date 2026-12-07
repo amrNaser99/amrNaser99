@@ -1,16 +1,32 @@
-<h1 align="center">Hi 👋, I'm Amr Nasser El-Sayed</h1>
-<h3 align="center">A passionate Flutter developer from Egypt</h3>
-
-- 👨‍💻 All of my projects are available at [https://github.com/amrNaser99](https://github.com/amrNaser99)
-
-- 📫 How to reach me **amrnaserr1@gmail.com**
-
-- 📄 Know about my experiences [Amr_Nasser El-Sayed_cv.pdf](https://github.com/amrNaser99/amrNaser99/files/12854177/Amr_Nasser.El-Sayed_Flutter_Cv.pdf)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/amrnaser" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="amrnaser" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://amrnaser99.github.io/assets/amr-nasser-mark.png" alt="Amr Nasser monogram" width="104" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<h1 align="center">Hi, I'm Amr Nasser El-Sayed</h1>
+
+<p align="center"><strong>Flutter Developer · Cairo, Egypt</strong></p>
+
+<p align="center">
+  <a href="https://amrnaser99.github.io/">Portfolio</a> ·
+  <a href="https://amrnaser99.github.io/assets/Amr-Nasser-El-Sayed-CV.pdf">CV (PDF)</a> ·
+  <a href="https://www.linkedin.com/in/amrnaser">LinkedIn</a> ·
+  <a href="mailto:amrrNaserr@gmail.com">Email</a>
+</p>
+
+I build production mobile apps and self-service kiosks with Flutter. My work includes keeping sales available during network outages, integrating payments and e-invoicing, and connecting apps to on-site hardware.
+
+## Selected work
+
+- **[POSMena Kiosk](https://amrnaser99.github.io/#posmena)** — Built offline sales and synchronization for Android and Windows kiosks. Integrated NearPay payments, ZATCA e-invoicing, and multilingual thermal receipt printing.
+- **Aljazira Takaful** — Built digital insurance flows for identity verification, premium calculation, payments, and PDF policy generation. Used Riverpod for state management.
+- **[EspressoLab](https://amrnaser99.github.io/#espressolab)** — Built customer ordering and loyalty features, including vouchers, campaigns, saved locations, and scheduled delivery.
+- **[TrackN](https://amrnaser99.github.io/#trackn)** — Implemented geofencing, camera verification, and offline attendance records with Firebase-backed synchronization.
+
+[View all projects on my portfolio](https://amrnaser99.github.io/#apps) · [Browse my public repositories](https://github.com/amrNaser99?tab=repositories)
+
+## Technical toolkit
+
+- **Flutter and Dart** — Clean Architecture, BLoC/Cubit, Riverpod, dependency injection
+- **APIs and offline data** — REST APIs, Dio, Retrofit, Firebase, SQLite, Isar
+- **Platform integrations** — Android and Windows kiosks, NearPay, hardware SDKs, thermal printers, QR and barcode scanning
+- **Release tooling** — Git, GitHub Actions, Fastlane, Flutter flavors, Firebase App Distribution, Crashlytics
